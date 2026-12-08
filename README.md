@@ -13,7 +13,7 @@ Building production agentic AI systems, frontier-grade small vision models, and 
 | Project | What it does | Highlight |
 | :--- | :--- | :--- |
 | [**AisleWatch**](https://github.com/magnusahmad/aislewatch) | 4B LoRA VLM + Hermes agent monitoring data-center CCTV with human-in-the-loop retraining | **0.834 Macro F1** at &#36;0.88 / 10k windows (<1% of frontier VLM cost, 6× faster) · *Paradigm Frontiers 2026* |
-| [**AO1 Clerk (`ledger`)**](https://github.com/magnusahmad/ledger) | Agentic AI operating platform for Greater China corporate secretarial firms | Email intake, playbook workflows, statutory forms, Playwright E2E & live LLM evals |
+| [**AO1 Clerk**](https://ao1.consulting) | Agentic AI workstation for Greater China corporate & accounting firms | Automated email/mailroom intake, playbook workflows, statutory filings (up to 90% time saved) |
 | [**Intern**](https://github.com/magnusahmad/intern) | Self-onboarding AI teammate shipped as a Hermes profile distribution | Installs once, researches your business, connects tools, and meets you on Telegram |
 | [**Printsi Agent Plugins**](https://github.com/magnusahmad/printsi-agent-plugins) | Portable Agent Plugin for Hermes & compatible hosts | Preflight-check a print-ready PDF for free, then print and deliver IRL |
 | [**When It Rains**](https://github.com/magnusahmad/whenitrains) | Latency-first Polymarket weather trading bot | Event-driven repricing around Hong Kong Observatory official daily highs |
